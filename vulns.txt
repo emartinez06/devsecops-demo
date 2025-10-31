@@ -1,0 +1,20 @@
+
+
+## Overview
+
+                    │                Analyzed Image                  
+────────────────────┼────────────────────────────────────────────────
+  Target            │  mywebapp-secure:SECURE                        
+    digest          │  7d6a3e4246cc                                  
+    platform        │ linux/arm64                                    
+    provenance      │ git@github.com:emartinez06/devsecops-demo.git  
+                    │  https://github.com/emartinez06/devsecops-demo/blob/7bf1a873b12a9d992b1c5237a148d94b521ad701      
+    vulnerabilities │    0C     0H     0M     0L                     
+    size            │ 6.2 MB                                         
+    packages        │ 34                                             
+
+
+## Packages and Vulnerabilities
+
+  No vulnerable packages detected
+
